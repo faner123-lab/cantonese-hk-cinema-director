@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.ass
+*.srt
+_tmp*/
+.DS_Store
+Thumbs.db
